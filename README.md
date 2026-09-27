@@ -344,3 +344,14 @@ git status
 ```
 
 <img width="1356" height="289" alt="Screenshot 2026-09-25 at 17 11 42" src="https://github.com/user-attachments/assets/c7189b0d-cec3-47e9-97da-c2c555b8fc8d" />
+
+Understanding the Value vocabulary:
+```
+find . -maxdepth 3 \( -iname '*vale*' -o -iname '*spelling*' -o -iname '*vocab*' \) -print
+```
+```
+grep -Rni "Binpacking\|binpacking" .vale* styles . 2>/dev/null | head -100
+```
+```
+vale content/
+```
