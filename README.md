@@ -355,3 +355,8 @@ grep -Rni "Binpacking\|binpacking" .vale* styles . 2>/dev/null | head -100
 ```
 vale content/
 ```
+
+Check for linting errors in a specific page:
+```
+vale content/getting-started/_index.md
+```
