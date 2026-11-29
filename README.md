@@ -26,6 +26,15 @@ cd ~/Desktop
 git clone https://github.com/edera-dev/docs-site.git
 ```
 
+Starting the Hugo docs server:
+The ```git submodule``` command pulls the Hugo theme, if the repo uses submodules. <br/>
+A fresh clone has no ```node_modules```. Running ```npm install``` should address this.
+```
+cd ~/Desktop/docs-site
+git submodule update --init --recursive
+npm install
+npm run dev
+
 In the ```docs-site``` directory, check for a specific markdown ```.md``` file you'd like to edit
 ```
 find content -iname '*falco*'
