@@ -34,7 +34,8 @@ cd ~/Desktop/docs-site
 git submodule update --init --recursive
 npm install
 npm run dev
-
+```
+<br/><br/>
 In the ```docs-site``` directory, check for a specific markdown ```.md``` file you'd like to edit
 ```
 find content -iname '*falco*'
