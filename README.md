@@ -26,7 +26,7 @@ cd ~/Desktop
 git clone https://github.com/edera-dev/docs-site.git
 ```
 
-Starting the Hugo docs server:
+### Starting the Hugo docs server
 The ```git submodule``` command pulls the Hugo theme, if the repo uses submodules. <br/>
 A fresh clone has no ```node_modules```. Running ```npm install``` should address this.
 ```
