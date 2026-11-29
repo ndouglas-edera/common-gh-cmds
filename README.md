@@ -1,4 +1,3 @@
-<img width="1984" height="898" alt="stats" src="https://github.com/user-attachments/assets/64832c89-9fb6-47a7-9c04-2dded9d962a8" /># Common GitHub Commands
 Bunch of random Github commands I'll probably need in the future
 
 ```
