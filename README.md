@@ -1,4 +1,4 @@
-# Common GitHub Commands
+<img width="1984" height="898" alt="stats" src="https://github.com/user-attachments/assets/64832c89-9fb6-47a7-9c04-2dded9d962a8" /># Common GitHub Commands
 Bunch of random Github commands I'll probably need in the future
 
 ```
@@ -370,3 +370,13 @@ Check for linting errors in a specific page:
 ```
 vale content/getting-started/_index.md
 ```
+
+Get statistics for file changes for a PR:
+```
+git diff origin/main --stat
+```
+
+<img width="1984" height="898" alt="stats" src="https://github.com/user-attachments/assets/30cc30b1-ccec-4c9b-b545-e300ddf84ba9" />
+
+
+
