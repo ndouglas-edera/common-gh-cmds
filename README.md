@@ -34,6 +34,17 @@ git submodule update --init --recursive
 npm install
 npm run dev
 ```
+
+Checking the status of a current PR vs. specifically the **Superplane** PR:
+```
+gh pr status
+gh pr checks 646
+```
+
+<img width="1084" height="560" alt="screenshot2" src="https://github.com/user-attachments/assets/31fca56c-e662-4f38-8809-a1639f57485c" />
+
+
+
 <br/><br/>
 In the ```docs-site``` directory, check for a specific markdown ```.md``` file you'd like to edit
 ```
